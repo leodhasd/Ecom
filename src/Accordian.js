@@ -1,4 +1,4 @@
-import {React,useState} from "react";
+import React, { useState } from "react";
  
 const Accordian = () =>{
  const[open,setOpen] = useState(null)

@@ -1,4 +1,4 @@
-import {React,useState} from 'react'
+import React, { useState } from 'react'
 import './Model.css'
 function Model() {
 const[model,setModel]=useState(false)
